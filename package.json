@@ -1,0 +1,11 @@
+{
+  "name": "u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a two-star store review of being an adult, where the unopened envelope on the table is the house's real aut",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
